@@ -304,3 +304,11 @@ Plan facts were checked against vendor pages in November 2026 and will drift. Ve
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [best-grok-tracking-tools](https://github.com/SharonVivenix/best-grok-tracking-tools): Best Grok tracking tools priced by the plan that really includes Grok, plus a stdlib Python tracker built on the xAI API.
+- [best-llm-tracking-tools](https://github.com/SharonVivenix/best-llm-tracking-tools): Best LLM tracking tools compared by sample size and cost per 1,000 answers, plus Python to put error bars on visibility scores.
+- [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
+- [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): AI visibility toolkit: audit pages for AEO, count AI crawler hits and score brand mentions in ChatGPT answers.
+- [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): Best AEO tracking tools compared by where they measure, plus Python to find AI crawler and citation gaps in your access logs.
