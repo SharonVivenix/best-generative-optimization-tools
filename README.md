@@ -307,6 +307,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related repositories
 
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
 - [best-grok-tracking-tools](https://github.com/SharonVivenix/best-grok-tracking-tools): Best Grok tracking tools priced by the plan that really includes Grok, plus a stdlib Python tracker built on the xAI API.
 - [best-llm-tracking-tools](https://github.com/SharonVivenix/best-llm-tracking-tools): Best LLM tracking tools compared by sample size and cost per 1,000 answers, plus Python to put error bars on visibility scores.
 - [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
